@@ -20,7 +20,7 @@ const projects: Project[] = [
     title: "یامی پلی",
     description:
       "وب‌سایتی در حوزه بدغذایی کودکان و ارائه راهکارهای تغذیه‌ای، با تمرکز بر تجربه کاربری و محتوای کاربردی.",
-    image: "/assets/project/project4.png",
+    image: "/my-website/assets/project/project4.png",
     tags: ["Web Design", "Development"],
   },
   {
@@ -29,7 +29,7 @@ const projects: Project[] = [
     title: "کندی شریف",
     description:
       "طراحی و توسعه فروشگاه اینترنتی محصولات دکوراتیو و چاپ سه‌بعدی با رابط فارسی و ساختار فروشگاهی.",
-    image: "/assets/project/project.png",
+    image: "/my-website/assets/project/project.png",
     tags: ["Python", "Django", "UI Design"],
   },
   {
@@ -38,7 +38,7 @@ const projects: Project[] = [
     title: "وب‌سایت دکتر مریم گنجینه",
     description:
       "طراحی و پیاده‌سازی وب‌سایت حرفه‌ای برای معرفی خدمات کوچینگ و مشاوره کسب‌وکار.",
-    image: "/assets/project/projet2.png",
+    image: "/my-website/assets/project/projet2.png",
     tags: ["WordPress", "UI Design"],
   },
   {
@@ -47,7 +47,7 @@ const projects: Project[] = [
     title: "سامانه تشخیص پلاک خودرو",
     description:
       "توسعه راهکار پردازش تصویر برای تشخیص پلاک خودرو و ارائه سرویس از طریق وب.",
-    image: "/assets/project/projet3.png",
+    image: "/my-website/assets/project/projet3.png",
     tags: ["Python", "Computer Vision", "API"],
   },
 ];
@@ -86,11 +86,11 @@ const skills = [
   "THREE.JS",
 ];
 const brands = [
-  { name: "Brand 1", logo: "/assets/logos/logo1.png" },
-  { name: "Phoenix", logo: "/assets/logos/logo2.png" },
-  { name: "Darsoo", logo: "/assets/logos/logo3.png" },
-  { name: "Zaban Master", logo: "/assets/logos/logo4.png" },
-  { name: "Cheragh", logo: "/assets/logos/logo5.png" },
+  { name: "Brand 1", logo: "/my-website/assets/logos/logo1.png" },
+  { name: "Phoenix", logo: "/my-website/assets/logos/logo2.png" },
+  { name: "Darsoo", logo: "/my-website/assets/logos/logo3.png" },
+  { name: "Zaban Master", logo: "/my-website/assets/logos/logo4.png" },
+  { name: "Cheragh", logo: "/my-website/assets/logos/logo5.png" },
 ];
 
 function Scene() {
@@ -501,7 +501,7 @@ export default function HomePage() {
             <div className="about-visual reveal">
               <div className="portrait">
                 <Image
-                  src="/assets/image/profile.png"
+                  src="/my-website/assets/image/profile.png"
                   alt="محمد نعمتی‌زاده"
                   width={490}
                   height={640}
